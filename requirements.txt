@@ -2,5 +2,5 @@
 PyYAML>=6.0
 pytest>=8.0
 ruff==0.17.6
-mypy==2.4.1
+mypy==2.5.0
 types-PyYAML>=6.0
